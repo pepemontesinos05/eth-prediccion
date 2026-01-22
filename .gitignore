@@ -1,0 +1,14 @@
+# Entorno virtual
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Datos (no subas archivos grandes a GitHub)
+data/*.csv
+data/*.parquet
+
+# Notebooks
+.ipynb_checkpoints/
